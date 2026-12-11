@@ -107,7 +107,12 @@
   <h1>Alertas Empleo IT</h1>
 
   <div class="filtros">
-    <input type="search" id="f-texto" placeholder="Buscar (SOC, SIEM, Madrid…)" aria-label="Buscar">
+    <input type="search" id="f-texto" placeholder="Buscar (SOC, sysadmin, Madrid…)" aria-label="Buscar">
+    <select id="f-cat" aria-label="Categoría">
+      <option value="">Todas las áreas</option>
+      <option value="seguridad">Ciberseguridad</option>
+      <option value="sistemas">Sistemas e IT (ASIR)</option>
+    </select>
     <select id="f-dias" aria-label="Antigüedad">
       <option value="1">Últimas 24 h</option>
       <option value="3">Últimos 3 días</option>
@@ -133,10 +138,10 @@
     const ts = (o) => { const t = Date.parse(o.fecha); return Number.isNaN(t) ? null : t; };
 
     // Preferencias del usuario (opcional: puede fallar en modo privado)
-    const guardar = () => { try { localStorage.setItem('filtros', JSON.stringify({ d: $('f-dias').value, e: $('f-espana').checked })); } catch {} };
+    const guardar = () => { try { localStorage.setItem('filtros', JSON.stringify({ d: $('f-dias').value, e: $('f-espana').checked, c: $('f-cat').value })); } catch {} };
     const recuperar = () => { try {
       const f = JSON.parse(localStorage.getItem('filtros') || 'null');
-      if (f) { $('f-dias').value = f.d; $('f-espana').checked = !!f.e; }
+      if (f) { $('f-dias').value = f.d; $('f-espana').checked = !!f.e; $('f-cat').value = f.c || ''; }
     } catch {} };
 
     function hace(t) {
@@ -152,6 +157,7 @@
       const texto = norm($('f-texto').value);
       const dias = Number($('f-dias').value);
       const soloEspana = $('f-espana').checked;
+      const cat = $('f-cat').value;
       const ahora = Date.now();
 
       const lista = ofertas
@@ -159,6 +165,8 @@
           const t = ts(o);
           if (dias && (t === null || ahora - t > dias * DIA)) return false;
           if (soloEspana && !o.esEspana) return false;
+          // Ofertas antiguas sin 'categorias' venían del filtro de seguridad.
+          if (cat && !(o.categorias && o.categorias.length ? o.categorias : ['seguridad']).includes(cat)) return false;
           if (texto && !norm(`${o.titulo} ${o.empresa} ${o.ubicacion} ${o.fuente}`).includes(texto)) return false;
           return true;
         })
@@ -228,7 +236,7 @@
     }
 
     recuperar();
-    ['f-texto', 'f-dias', 'f-espana'].forEach((id) =>
+    ['f-texto', 'f-cat', 'f-dias', 'f-espana'].forEach((id) =>
       $(id).addEventListener(id === 'f-texto' ? 'input' : 'change', () => { guardar(); if (ofertas.length) pintar(); }));
     cargarOfertas();
   </script>

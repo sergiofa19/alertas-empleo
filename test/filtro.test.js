@@ -28,3 +28,13 @@ test('detecta España por país o ciudad, sin falsos positivos típicos', () => 
   assert.ok(!esEspana('Santiago, Chile'));
   assert.ok(!esEspana('Worldwide'));
 });
+
+const { categorias } = require('../lib/filtro');
+test('perfil ASIR: sistemas e IT', () => {
+  assert.deepStrictEqual(categorias({ titulo: 'Técnico/a de Soporte IT N1' }), ['sistemas']);
+  assert.deepStrictEqual(categorias({ titulo: 'Administrador de Sistemas Linux' }), ['sistemas']);
+  assert.deepStrictEqual(categorias({ titulo: 'Analista SOC' }), ['seguridad']);
+  assert.deepStrictEqual(categorias({ titulo: 'Sysadmin y seguridad informática' }).sort(), ['seguridad', 'sistemas']);
+  assert.deepStrictEqual(categorias({ titulo: 'Desarrollador React' }), []);
+  assert.deepStrictEqual(categorias({ titulo: 'Administrador de fincas' }), []);
+});
