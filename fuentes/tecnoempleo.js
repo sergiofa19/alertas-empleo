@@ -16,7 +16,7 @@ async function obtenerTecnoempleo() {
 
     // Cambiado a la landing principal de ofertas para capturar más resultados
     const url = 'https://www.tecnoempleo.com/ofertas-trabajo/';
-    await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.goto(url, { waitUntil: 'networkidle2', timeout: 45000 });
 
     const resultados = await page.evaluate(() => {
       const items = document.querySelectorAll('a[href*="/ofertas-trabajo/"]');
@@ -50,6 +50,15 @@ async function obtenerTecnoempleo() {
       return list;
     });
 
+    if (resultados.length === 0) {
+      // Diagnóstico: ¿página bloqueada por antibot, vacía o con otra estructura?
+      const diag = await page.evaluate(() => ({
+        titulo: document.title,
+        enlaces: document.querySelectorAll('a').length,
+        inicio: document.body ? document.body.innerText.slice(0, 200).replace(/\s+/g, ' ') : ''
+      }));
+      console.log('[Tecnoempleo] 0 ofertas. Diagnóstico de la página:', JSON.stringify(diag));
+    }
     ofertas.push(...resultados);
     console.log(`[Tecnoempleo] Se encontraron ${ofertas.length} ofertas vía Puppeteer.`);
 
