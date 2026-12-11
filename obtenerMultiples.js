@@ -1,58 +1,56 @@
-const fetch = require('node-fetch');
 const obtenerRSS = require('./fuentes/rss');
 const obtenerTecnoempleo = require('./fuentes/tecnoempleo');
+const { esOfertaRelevante, depurar } = require('./lib/filtro');
 
-// Palabras clave enfocas en SOC y Ciberseguridad
-const PALABRAS_CLAVE = ['soc', 'siem', 'sentinel', 'ciberseguridad', 'cybersecurity', 'seguridad', 'analista', 'incident'];
+const URL_BACKEND = process.env.URL_BACKEND || 'https://alertas-empleo.onrender.com/actualizar';
+const TOKEN = process.env.API_TOKEN;
 
-function esOfertaRelevante(oferta) {
-  if (!oferta || !oferta.titulo) return false;
-  const texto = oferta.titulo.toLowerCase();
-  return PALABRAS_CLAVE.some(keyword => texto.includes(keyword));
-}
+const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function ejecutarOrquestador() {
-  console.log('🚀 Iniciando recolección de ofertas...');
-  let todasLasOfertas = [];
-
-  // 1. Feeds RSS
-  console.log('🔍 Consultando Feeds RSS...');
-  const ofertasRSS = await obtenerRSS();
-  todasLasOfertas.push(...ofertasRSS);
-
-  // 2. Tecnoempleo vía Puppeteer
-  console.log('🔍 Consultando Tecnoempleo...');
-  const ofertasTecno = await obtenerTecnoempleo();
-  todasLasOfertas.push(...ofertasTecno);
-
-  // Filtrar ofertas por palabras clave
-  const ofertasFiltradas = todasLasOfertas.filter(esOfertaRelevante);
-  console.log(`\n✅ Total de ofertas relevantes filtradas: ${ofertasFiltradas.length}`);
-
-  // Enviar a Render
-  if (ofertasFiltradas.length > 0) {
+// Render (plan gratuito) tarda hasta ~1 min en despertar: reintentamos con timeout generoso.
+async function enviar(ofertas, intentos = 4) {
+  for (let i = 1; i <= intentos; i++) {
     try {
-      // URL real de tu servicio desplegado en Render
-      const URL_RENDER = process.env.URL_BACKEND || 'https://alertas-empleo.onrender.com/actualizar';
-      console.log(`📡 Enviando ofertas a ${URL_RENDER}...`);
-
-      const res = await fetch(URL_RENDER, {
+      const res = await fetch(URL_BACKEND, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(ofertasFiltradas)
+        headers: {
+          'Content-Type': 'application/json',
+          ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {})
+        },
+        body: JSON.stringify(ofertas),
+        signal: AbortSignal.timeout(90_000)
       });
-
-      if (res.ok) {
-        console.log('🎉 Ofertas enviadas con éxito al backend.');
-      } else {
-        console.error(`❌ Error en respuesta del backend: ${res.status}`);
-      }
+      if (res.ok) return;
+      // Errores 4xx (token incorrecto, payload inválido) no se arreglan reintentando.
+      if (res.status >= 400 && res.status < 500) throw new Error(`HTTP ${res.status} (no reintentable)`);
+      console.error(`Intento ${i}/${intentos}: HTTP ${res.status}`);
     } catch (err) {
-      console.error('❌ Error al enviar ofertas a Render:', err.message);
+      if (/no reintentable/.test(err.message)) throw err;
+      console.error(`Intento ${i}/${intentos}: ${err.message}`);
     }
-  } else {
-    console.log('ℹ️ No se encontraron ofertas nuevas que coincidan con los filtros.');
+    if (i < intentos) await dormir(10_000 * i);
   }
+  throw new Error('No se pudo enviar al backend tras varios intentos');
 }
 
-ejecutarOrquestador();
+async function main() {
+  console.log('🚀 Iniciando recolección de ofertas...');
+  // Las fuentes se consultan en paralelo y una caída no tumba a las demás.
+  const resultados = await Promise.allSettled([obtenerRSS(), obtenerTecnoempleo()]);
+  const todas = resultados.flatMap((r) => (r.status === 'fulfilled' ? r.value : []));
+
+  const ofertas = depurar(todas.filter(esOfertaRelevante));
+  console.log(`✅ ${todas.length} recogidas → ${ofertas.length} relevantes (sin duplicados)`);
+
+  if (ofertas.length === 0) {
+    console.log('ℹ️ Nada que enviar.');
+    return;
+  }
+  await enviar(ofertas);
+  console.log('🎉 Ofertas enviadas con éxito.');
+}
+
+main().catch((err) => {
+  console.error('❌', err.message);
+  process.exit(1); // el workflow de GitHub Actions ahora falla de verdad y avisa
+});

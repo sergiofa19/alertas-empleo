@@ -1,0 +1,20 @@
+const test = require('node:test');
+const assert = require('node:assert');
+const { esOfertaRelevante, depurar } = require('../lib/filtro');
+
+test('coincide por palabra completa', () => {
+  assert.ok(esOfertaRelevante({ titulo: 'Analista SOC N1' }));
+  assert.ok(esOfertaRelevante({ titulo: 'Especialista en Ciberseguridad' }));
+  assert.ok(esOfertaRelevante({ titulo: 'Seguridad informática – Junior' }));
+});
+test('no hay falsos positivos por subcadena', () => {
+  assert.ok(!esOfertaRelevante({ titulo: 'Community manager de redes sociales' }));
+  assert.ok(!esOfertaRelevante({ titulo: 'Analista financiero' }));
+  assert.ok(!esOfertaRelevante({ titulo: 'Asociado comercial' }));
+});
+test('depurar quita duplicados y ordena por fecha', () => {
+  const r = depurar([
+    { enlace: 'a', fecha: '2026-01-01' }, { enlace: 'b', fecha: '2026-02-01' }, { enlace: 'a', fecha: '2026-03-01' }
+  ]);
+  assert.deepStrictEqual(r.map((o) => o.enlace), ['b', 'a']);
+});
