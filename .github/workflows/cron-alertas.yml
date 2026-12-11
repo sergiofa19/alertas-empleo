@@ -2,27 +2,27 @@ name: Cron Alertas Empleo
 
 on:
   schedule:
-    - cron: '0 8,15 * * *'
+    - cron: '0 8,15 * * *' # UTC
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   scraping:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 15
     steps:
-      - name: Checkout del código
-        uses: actions/checkout@v4
-
-      - name: Configurar Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '22'
-
-      - name: Instalar dependencias de Node
-        run: npm install
-
-      - name: Instalar navegador Chrome
-        run: npx puppeteer browsers install chrome
-
+          cache: npm
+      # npm install ya descarga Chrome para puppeteer; el paso extra "browsers install" sobraba.
+      - run: npm install
+      - run: npm test
       - name: Ejecutar orquestador de ofertas
         run: node obtenerMultiples.js
+        env:
+          URL_BACKEND: ${{ secrets.URL_BACKEND }}
+          API_TOKEN: ${{ secrets.API_TOKEN }}

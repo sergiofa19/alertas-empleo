@@ -1,4 +1,3 @@
-const fetch = require('node-fetch');
 const xml2js = require('xml2js');
 
 const FEEDS_RSS = [
@@ -17,7 +16,7 @@ async function obtenerRSS() {
         headers: {
           'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
         },
-        timeout: 10000
+        signal: AbortSignal.timeout(10000)
       });
 
       if (!response.ok) {

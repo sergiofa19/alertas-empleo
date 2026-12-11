@@ -1,5 +1,3 @@
-const fetch = require('node-fetch');
-
 /**
  * Obtiene ofertas de empleo desde la API pública de Manfred
  */
@@ -9,6 +7,7 @@ async function obtenerManfred() {
     const url = 'https://api.getmanfred.com/offers';
     
     const response = await fetch(url, {
+      signal: AbortSignal.timeout(10000),
       headers: {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
         'Accept': 'application/json'

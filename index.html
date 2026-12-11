@@ -121,27 +121,33 @@
         contenedor.innerHTML = ''; // Limpiar mensaje de carga
 
         ofertas.forEach(oferta => {
+          // Se construye con textContent (nunca innerHTML): los títulos vienen de scraping/RSS
+          // y no son de fiar (riesgo de XSS).
           const card = document.createElement('div');
           card.className = 'card';
 
-          const fecha = oferta.fecha ? new Date(oferta.fecha).toLocaleDateString('es-ES', {
-            day: '2-digit',
-            month: '2-digit',
-            year: 'numeric',
-            hour: '2-digit',
-            minute: '2-digit'
-          }) : 'Fecha no disponible';
+          const h2 = document.createElement('h2');
+          const a = document.createElement('a');
+          a.textContent = oferta.titulo;
+          a.href = /^https?:\/\//i.test(oferta.enlace) ? oferta.enlace : '#';
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          h2.appendChild(a);
 
-          card.innerHTML = `
-            <h2><a href="${oferta.enlace}" target="_blank" rel="noopener noreferrer">${oferta.titulo}</a></h2>
-            <div class="meta">
-              <span>🏢 ${oferta.empresa || 'Desconocida'}</span>
-              <span>📍 ${oferta.ubicacion || 'Remoto'}</span>
-              <span>📡 ${oferta.fuente || 'Web'}</span>
-              <span>📅 ${fecha}</span>
-            </div>
-          `;
+          const fecha = oferta.fecha && !isNaN(new Date(oferta.fecha))
+            ? new Date(oferta.fecha).toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' })
+            : 'Fecha no disponible';
 
+          const meta = document.createElement('div');
+          meta.className = 'meta';
+          [`🏢 ${oferta.empresa || 'Desconocida'}`, `📍 ${oferta.ubicacion || 'Remoto'}`,
+           `📡 ${oferta.fuente || 'Web'}`, `📅 ${fecha}`].forEach(t => {
+            const span = document.createElement('span');
+            span.textContent = t;
+            meta.appendChild(span);
+          });
+
+          card.append(h2, meta);
           contenedor.appendChild(card);
         });
 

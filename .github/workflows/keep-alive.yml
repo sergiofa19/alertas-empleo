@@ -1,0 +1,17 @@
+name: Keep Alive
+
+# Despierta el servicio de Render (plan gratuito se duerme tras ~15 min) cada 10 min.
+# Sustituye al antiguo workflow que hacía commits cada 12 h sin tocar Render.
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: curl -fsS --max-time 60 --retry 2 "${{ secrets.URL_BASE }}/health"
