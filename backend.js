@@ -48,7 +48,8 @@ app.post('/actualizar', (req, res) => {
       ubicacion: textoSeguro(o?.ubicacion, 100),
       enlace: urlSegura(o?.enlace),
       fuente: textoSeguro(o?.fuente, 50),
-      fecha: textoSeguro(o?.fecha, 40)
+      fecha: textoSeguro(o?.fecha, 40),
+      esEspana: o?.esEspana === true
     }))
     .filter((o) => o.titulo && o.enlace)
     .slice(0, MAX_OFERTAS);

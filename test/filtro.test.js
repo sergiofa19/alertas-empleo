@@ -18,3 +18,13 @@ test('depurar quita duplicados y ordena por fecha', () => {
   ]);
   assert.deepStrictEqual(r.map((o) => o.enlace), ['b', 'a']);
 });
+
+const { esEspana } = require('../lib/ubicacion');
+test('detecta España por país o ciudad, sin falsos positivos típicos', () => {
+  assert.ok(esEspana('Madrid, España'));
+  assert.ok(esEspana('Remote - Spain'));
+  assert.ok(esEspana('Analista SOC (Barcelona)'));
+  assert.ok(!esEspana('Remote - LATAM'));
+  assert.ok(!esEspana('Santiago, Chile'));
+  assert.ok(!esEspana('Worldwide'));
+});
