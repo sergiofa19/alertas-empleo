@@ -17,7 +17,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: npm
       # npm install ya descarga Chrome para puppeteer; el paso extra "browsers install" sobraba.
       - run: npm install
       - run: npm test
