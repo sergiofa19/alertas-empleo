@@ -99,6 +99,8 @@
     .filtros input[type="search"] { flex: 1 1 200px; min-width: 0; }
     .filtros label { color: var(--subtext-color); font-size: 0.95rem; display: flex; gap: 6px; align-items: center; cursor: pointer; }
     .contador { width: 100%; max-width: 800px; color: var(--subtext-color); font-size: 0.85rem; margin: -6px 0 12px; }
+    .pie { margin: 28px 0 8px; font-size: 0.8rem; color: var(--subtext-color); text-align: center; }
+    .pie a { color: var(--accent-color); }
     .nueva { background: #0c4a6e !important; color: #bae6fd; }
   </style>
 </head>
@@ -127,6 +129,8 @@
   <div id="contenedor-ofertas">
     <p class="estado">⏳ Cargando ofertas... (Si Render está dormido, puede tardar unos segundos)</p>
   </div>
+
+  <p class="pie">Fuentes: <a href="https://www.getonbrd.com" target="_blank" rel="noopener noreferrer">Get on Board</a> · <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer">Himalayas</a></p>
 
   <script>
     const API_URL = 'https://alertas-empleo.onrender.com/api/ofertas';

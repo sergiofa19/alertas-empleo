@@ -1,5 +1,6 @@
 const obtenerRSS = require('./fuentes/rss');
 const obtenerTecnoempleo = require('./fuentes/tecnoempleo');
+const obtenerHimalayas = require('./fuentes/himalayas');
 const { esOfertaRelevante, categorias, depurar } = require('./lib/filtro');
 
 const URL_BACKEND = process.env.URL_BACKEND || 'https://alertas-empleo.onrender.com/actualizar';
@@ -36,7 +37,7 @@ async function enviar(ofertas, intentos = 4) {
 async function main() {
   console.log('🚀 Iniciando recolección de ofertas...');
   // Las fuentes se consultan en paralelo y una caída no tumba a las demás.
-  const resultados = await Promise.allSettled([obtenerRSS(), obtenerTecnoempleo()]);
+  const resultados = await Promise.allSettled([obtenerRSS(), obtenerTecnoempleo(), obtenerHimalayas()]);
   const todas = resultados.flatMap((r) => (r.status === 'fulfilled' ? r.value : []));
 
   const ofertas = depurar(
