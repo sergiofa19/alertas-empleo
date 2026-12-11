@@ -8,6 +8,7 @@ const PORT = process.env.PORT || 3000;
 const DATA_FILE = path.join(__dirname, 'data.json');
 const API_TOKEN = process.env.API_TOKEN; // obligatorio en producción
 const MAX_OFERTAS = 500;
+const CATEGORIAS = ['seguridad', 'sistemas'];
 
 app.disable('x-powered-by');
 
@@ -48,7 +49,9 @@ app.post('/actualizar', (req, res) => {
       ubicacion: textoSeguro(o?.ubicacion, 100),
       enlace: urlSegura(o?.enlace),
       fuente: textoSeguro(o?.fuente, 50),
-      fecha: textoSeguro(o?.fecha, 40)
+      fecha: textoSeguro(o?.fecha, 40),
+      esEspana: o?.esEspana === true,
+      categorias: (Array.isArray(o?.categorias) ? o.categorias : []).filter((c) => CATEGORIAS.includes(c))
     }))
     .filter((o) => o.titulo && o.enlace)
     .slice(0, MAX_OFERTAS);

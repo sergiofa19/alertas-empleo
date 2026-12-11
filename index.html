@@ -87,77 +87,161 @@
       font-size: 1.1rem;
       margin-top: 30px;
     }
+
+    .filtros {
+      width: 100%; max-width: 800px; display: flex; flex-wrap: wrap; gap: 10px;
+      align-items: center; margin-bottom: 18px;
+    }
+    .filtros input[type="search"], .filtros select {
+      background: var(--card-bg); color: var(--text-color); border: 1px solid #334155;
+      border-radius: 6px; padding: 8px 10px; font-size: 0.95rem;
+    }
+    .filtros input[type="search"] { flex: 1 1 200px; min-width: 0; }
+    .filtros label { color: var(--subtext-color); font-size: 0.95rem; display: flex; gap: 6px; align-items: center; cursor: pointer; }
+    .contador { width: 100%; max-width: 800px; color: var(--subtext-color); font-size: 0.85rem; margin: -6px 0 12px; }
+    .pie { margin: 28px 0 8px; font-size: 0.8rem; color: var(--subtext-color); text-align: center; }
+    .pie a { color: var(--accent-color); }
+    .nueva { background: #0c4a6e !important; color: #bae6fd; }
   </style>
 </head>
 <body>
 
   <h1>Alertas Empleo IT</h1>
 
+  <div class="filtros">
+    <input type="search" id="f-texto" placeholder="Buscar (SOC, sysadmin, Madrid…)" aria-label="Buscar">
+    <select id="f-cat" aria-label="Categoría">
+      <option value="">Todas las áreas</option>
+      <option value="seguridad">Ciberseguridad</option>
+      <option value="sistemas">Sistemas e IT (ASIR)</option>
+    </select>
+    <select id="f-dias" aria-label="Antigüedad">
+      <option value="1">Últimas 24 h</option>
+      <option value="3">Últimos 3 días</option>
+      <option value="7" selected>Últimos 7 días</option>
+      <option value="30">Últimos 30 días</option>
+      <option value="0">Cualquier fecha</option>
+    </select>
+    <label><input type="checkbox" id="f-espana"> Solo España</label>
+  </div>
+  <div class="contador" id="contador"></div>
+
   <div id="contenedor-ofertas">
     <p class="estado">⏳ Cargando ofertas... (Si Render está dormido, puede tardar unos segundos)</p>
   </div>
 
+  <p class="pie">Fuentes: <a href="https://www.getonbrd.com" target="_blank" rel="noopener noreferrer">Get on Board</a> · <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer">Himalayas</a></p>
+
   <script>
-    // URL de tu API en Render
     const API_URL = 'https://alertas-empleo.onrender.com/api/ofertas';
+    const DIA = 24 * 60 * 60 * 1000;
+    let ofertas = [];
+
+    const $ = (id) => document.getElementById(id);
+    const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const ts = (o) => { const t = Date.parse(o.fecha); return Number.isNaN(t) ? null : t; };
+
+    // Preferencias del usuario (opcional: puede fallar en modo privado)
+    const guardar = () => { try { localStorage.setItem('filtros', JSON.stringify({ d: $('f-dias').value, e: $('f-espana').checked, c: $('f-cat').value })); } catch {} };
+    const recuperar = () => { try {
+      const f = JSON.parse(localStorage.getItem('filtros') || 'null');
+      if (f) { $('f-dias').value = f.d; $('f-espana').checked = !!f.e; $('f-cat').value = f.c || ''; }
+    } catch {} };
+
+    function hace(t) {
+      const h = (Date.now() - t) / 3600000;
+      if (h < 1) return 'hace minutos';
+      if (h < 24) return `hace ${Math.floor(h)} h`;
+      const d = Math.floor(h / 24);
+      return d === 1 ? 'hace 1 día' : `hace ${d} días`;
+    }
+
+    function pintar() {
+      const contenedor = $('contenedor-ofertas');
+      const texto = norm($('f-texto').value);
+      const dias = Number($('f-dias').value);
+      const soloEspana = $('f-espana').checked;
+      const cat = $('f-cat').value;
+      const ahora = Date.now();
+
+      const lista = ofertas
+        .filter((o) => {
+          const t = ts(o);
+          if (dias && (t === null || ahora - t > dias * DIA)) return false;
+          if (soloEspana && !o.esEspana) return false;
+          // Ofertas antiguas sin 'categorias' venían del filtro de seguridad.
+          if (cat && !(o.categorias && o.categorias.length ? o.categorias : ['seguridad']).includes(cat)) return false;
+          if (texto && !norm(`${o.titulo} ${o.empresa} ${o.ubicacion} ${o.fuente}`).includes(texto)) return false;
+          return true;
+        })
+        // Más nuevas primero; las que no tienen fecha, al final.
+        .sort((a, b) => (ts(b) ?? -Infinity) - (ts(a) ?? -Infinity));
+
+      $('contador').textContent = `${lista.length} de ${ofertas.length} ofertas`;
+      contenedor.innerHTML = '';
+
+      if (lista.length === 0) {
+        const p = document.createElement('p');
+        p.className = 'estado';
+        p.textContent = 'ℹ️ Ninguna oferta con estos filtros. Prueba a ampliar la antigüedad o quitar "Solo España".';
+        contenedor.appendChild(p);
+        return;
+      }
+
+      lista.forEach((oferta) => {
+        // textContent (nunca innerHTML): los datos vienen de scraping/RSS y no son de fiar.
+        const card = document.createElement('div');
+        card.className = 'card';
+
+        const h2 = document.createElement('h2');
+        const a = document.createElement('a');
+        a.textContent = oferta.titulo;
+        a.href = /^https?:\/\//i.test(oferta.enlace) ? oferta.enlace : '#';
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        h2.appendChild(a);
+
+        const t = ts(oferta);
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        [
+          [`🏢 ${oferta.empresa || 'Desconocida'}`],
+          [`📍 ${oferta.ubicacion || 'Remoto'}`],
+          [`📡 ${oferta.fuente || 'Web'}`],
+          [`📅 ${t === null ? 'Fecha no disponible' : hace(t)}`, t !== null && ahora - t < 2 * DIA]
+        ].forEach(([txt, nueva]) => {
+          const span = document.createElement('span');
+          span.textContent = txt;
+          if (nueva) span.className = 'nueva';
+          meta.appendChild(span);
+        });
+
+        card.append(h2, meta);
+        contenedor.appendChild(card);
+      });
+    }
 
     async function cargarOfertas() {
-      const contenedor = document.getElementById('contenedor-ofertas');
-
+      const contenedor = $('contenedor-ofertas');
       try {
         const respuesta = await fetch(API_URL);
-
-        if (!respuesta.ok) {
-          throw new Error(`HTTP Error: ${respuesta.status}`);
-        }
-
-        const ofertas = await respuesta.json();
-
-        if (!Array.isArray(ofertas) || ofertas.length === 0) {
+        if (!respuesta.ok) throw new Error(`HTTP Error: ${respuesta.status}`);
+        const datos = await respuesta.json();
+        ofertas = Array.isArray(datos) ? datos : [];
+        if (ofertas.length === 0) {
           contenedor.innerHTML = '<p class="estado">ℹ️ No hay ofertas disponibles por ahora.</p>';
           return;
         }
-
-        contenedor.innerHTML = ''; // Limpiar mensaje de carga
-
-        ofertas.forEach(oferta => {
-          // Se construye con textContent (nunca innerHTML): los títulos vienen de scraping/RSS
-          // y no son de fiar (riesgo de XSS).
-          const card = document.createElement('div');
-          card.className = 'card';
-
-          const h2 = document.createElement('h2');
-          const a = document.createElement('a');
-          a.textContent = oferta.titulo;
-          a.href = /^https?:\/\//i.test(oferta.enlace) ? oferta.enlace : '#';
-          a.target = '_blank';
-          a.rel = 'noopener noreferrer';
-          h2.appendChild(a);
-
-          const fecha = oferta.fecha && !isNaN(new Date(oferta.fecha))
-            ? new Date(oferta.fecha).toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' })
-            : 'Fecha no disponible';
-
-          const meta = document.createElement('div');
-          meta.className = 'meta';
-          [`🏢 ${oferta.empresa || 'Desconocida'}`, `📍 ${oferta.ubicacion || 'Remoto'}`,
-           `📡 ${oferta.fuente || 'Web'}`, `📅 ${fecha}`].forEach(t => {
-            const span = document.createElement('span');
-            span.textContent = t;
-            meta.appendChild(span);
-          });
-
-          card.append(h2, meta);
-          contenedor.appendChild(card);
-        });
-
+        pintar();
       } catch (error) {
         console.error('Error al cargar ofertas:', error);
         contenedor.innerHTML = '<p class="estado">❌ Error al conectar con el servidor. Revisa que Render esté activo.</p>';
       }
     }
 
-    // Ejecutar al cargar la página
+    recuperar();
+    ['f-texto', 'f-cat', 'f-dias', 'f-espana'].forEach((id) =>
+      $(id).addEventListener(id === 'f-texto' ? 'input' : 'change', () => { guardar(); if (ofertas.length) pintar(); }));
     cargarOfertas();
   </script>
 </body>

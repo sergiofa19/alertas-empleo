@@ -42,7 +42,8 @@ async function obtenerTecnoempleo() {
             ubicacion: 'España',
             enlace: link,
             fuente: 'Tecnoempleo',
-            fecha: new Date().toISOString()
+            fecha: new Date().toISOString(),
+            esEspana: true
           });
         }
       });
