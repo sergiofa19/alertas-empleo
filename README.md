@@ -4,7 +4,7 @@ Recoge ofertas de empleo de ciberseguridad y sistemas e IT (perfil ASIR), las fi
 
 ```
 GitHub Actions (cron 08:00 y 15:00 UTC)
-   └─ obtenerMultiples.js → fuentes (Get on Board, Himalayas, Tecnoempleo) → filtro + deduplicado
+   └─ obtenerMultiples.js → fuentes (Get on Board, Himalayas) → filtro + deduplicado
           └─ out/data.json ─▶ commit en la rama "datos" ─▶ raw.githubusercontent.com
                                                               └─ index.html (lee data.json)
 ```
