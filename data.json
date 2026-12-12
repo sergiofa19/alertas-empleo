@@ -1,41 +1,5 @@
 [
   {
-    "titulo": "Ofertas de empleo de linux",
-    "empresa": "Tecnoempleo",
-    "ubicacion": "España",
-    "enlace": "https://www.tecnoempleo.com/ofertas-trabajo/linux",
-    "fuente": "Tecnoempleo",
-    "fecha": "2026-12-12T01:24:13.011Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Empleo de Ciberseguridad",
-    "empresa": "Tecnoempleo",
-    "ubicacion": "España",
-    "enlace": "https://www.tecnoempleo.com/ofertas-trabajo/ciberseguridad",
-    "fuente": "Tecnoempleo",
-    "fecha": "2026-12-12T01:24:13.011Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Empleo de DevOps",
-    "empresa": "Tecnoempleo",
-    "ubicacion": "España",
-    "enlace": "https://www.tecnoempleo.com/ofertas-trabajo/devops",
-    "fuente": "Tecnoempleo",
-    "fecha": "2026-12-12T01:24:13.011Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "DevOps / Platform Engineer",
     "empresa": "Niuro",
     "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Mexico , Chile",
