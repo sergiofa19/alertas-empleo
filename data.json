@@ -1,8 +1,164 @@
 [
   {
+    "titulo": "Ingeniero/a Cloud & DevOps AWS Kubernetes (100% Remoto)",
+    "empresa": "knowmad mood",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/buzzmn/jobs/ingeniero-a-cloud-devops-aws-kubernetes-100-remoto?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T20:18:21.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Senior DevOps and Systems Engineer",
+    "empresa": "Snappy Shopper",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/snappy-shopper/jobs/senior-devops-and-systems-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T19:42:32.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Project Manager Ciberseguridad",
+    "empresa": "Abast",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/abast/jobs/project-manager-ciberseguridad?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T19:28:30.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Security Analyst 2nd Lvl (m/w/d)",
+    "empresa": "water IT Security GmbH",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T17:27:55.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Técnico de Monitorización (Nagios)",
+    "empresa": "TECDATA ENGINEERING",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/tecnico-de-monitorizacion-nagios?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T16:40:46.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Administrador/a McAfee – Threat Prevention & DLP",
+    "empresa": "TECDATA ENGINEERING",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/administrador-a-mcafee-threat-prevention-dlp?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T14:37:35.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Senior Network & Cloud Engineer",
+    "empresa": "Exclusive Networks USA",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/exclusive-networks-usa/jobs/senior-network-cloud-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T12:39:48.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Ingeniero/a de Ciberseguridad IT/OT – Entornos Industriales",
+    "empresa": "Excelia, SL",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/excelia-sl/jobs/ingeniero-a-de-ciberseguridad-it-ot-entornos-industriales?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T11:32:42.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Senior Kubernetes (SRE)",
+    "empresa": "Logicalis Spain",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/logicalis-com/jobs/senior-kubernetes-sre?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T07:58:43.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Cyber Incident Response Manager",
+    "empresa": "Fever",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/fever/jobs/cyber-incident-response-manager-8131082543?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T05:32:25.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "DevOps Architect",
+    "empresa": "Logicalis Spain",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/logicalis-com/jobs/devops-architect-2374655824?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T04:20:34.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Senior Azure DevOps Engineer",
+    "empresa": "Magnet",
+    "ubicacion": "Santiago, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-azure-senior-magnet-santiago",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-12T04:11:17.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Infrastructure & Automation Engineer",
+    "empresa": "Excelia, SL",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/excelia-sl/jobs/infrastructure-automation-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T03:58:56.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
     "titulo": "DevOps / Platform Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Mexico , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-platform-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-11T22:57:26.000Z",
@@ -168,42 +324,6 @@
     ]
   },
   {
-    "titulo": "Devops AWS Enterprise/Gitlab CI",
-    "empresa": "Grupo NS",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/devops-aws-enterprise-gitlab-ci?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-10T08:05:21.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Senior DevOps Engineer – Google Cloud (Part-time, Remote, CET)",
-    "empresa": "DVT",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/dvt-co/jobs/senior-devops-engineer-google-cloud-part-time-remote-cet?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-10T07:28:46.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Senior Data Engineer (DataOps / DevOps)",
-    "empresa": "MDW (My Data Works)",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/mdw-my-data-works/jobs/senior-data-engineer-dataops-devops?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-10T06:41:22.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "JR-212901 IT Support Specialist",
     "empresa": "Customertimes",
     "ubicacion": "Remoto (España)",
@@ -222,18 +342,6 @@
     "enlace": "https://himalayas.app/companies/experience-it/jobs/devops-junior-remoto?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-12-10T03:42:37.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "DevOps Engineer",
-    "empresa": "Abast",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/abast/jobs/devops-engineer?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-10T03:27:45.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
@@ -331,18 +439,6 @@
     "fuente": "getonbrd.com",
     "fecha": "2026-12-07T19:37:25.000Z",
     "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "🟢 Linux Systems Software Engineer",
-    "empresa": "Аrctic7",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/rctic7/jobs/linux-systems-software-engineer?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-07T19:01:04.000Z",
-    "esEspana": true,
     "categorias": [
       "sistemas"
     ]
@@ -685,18 +781,6 @@
     ]
   },
   {
-    "titulo": "Service Desk Analyst (French & English) – Remote | Latam or Europe",
-    "empresa": "Pearster",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/pearster/jobs/service-desk-analyst-french-english-remote-latam-or-europe-9316454677?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-21T04:00:35.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "DevOps (a Demanda, Híbrido)",
     "empresa": "Lisit",
     "ubicacion": "Santiago, Chile",
@@ -1000,7 +1084,7 @@
   {
     "titulo": "AI Infrastructure Platform Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Mexico , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ai-infrastructure-platform-engineer-niuro-remote-e893",
     "fuente": "getonbrd.com",
     "fecha": "2026-10-15T19:06:08.000Z",
