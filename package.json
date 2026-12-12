@@ -2,7 +2,9 @@
   "name": "alertas-empleo",
   "version": "1.1.0",
   "main": "backend.js",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "start": "node backend.js",
     "scrape": "node obtenerMultiples.js",
@@ -11,8 +13,5 @@
   "dependencies": {
     "express": "^4.19.2",
     "xml2js": "^0.6.2"
-  },
-  "devDependencies": {
-    "puppeteer": "^22.0.0"
   }
 }

@@ -1,5 +1,4 @@
 const obtenerRSS = require('./fuentes/rss');
-const obtenerTecnoempleo = require('./fuentes/tecnoempleo');
 const obtenerHimalayas = require('./fuentes/himalayas');
 const { esOfertaRelevante, categorias, depurar } = require('./lib/filtro');
 
@@ -13,7 +12,7 @@ const SALIDA = process.env.OUTPUT_FILE || path.join('out', 'data.json');
 async function main() {
   console.log('🚀 Iniciando recolección de ofertas...');
   // Las fuentes se consultan en paralelo y una caída no tumba a las demás.
-  const resultados = await Promise.allSettled([obtenerRSS(), obtenerTecnoempleo(), obtenerHimalayas()]);
+  const resultados = await Promise.allSettled([obtenerRSS(), obtenerHimalayas()]);
   const todas = resultados.flatMap((r) => (r.status === 'fulfilled' ? r.value : []));
 
   const ofertas = depurar(
