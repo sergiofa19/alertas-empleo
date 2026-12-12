@@ -1,31 +1,32 @@
-# Alertas Empleo (SOC / Ciberseguridad)
+# Alertas Empleo (SOC / Ciberseguridad / Sistemas)
 
-Recoge ofertas de empleo de ciberseguridad (SOC, SIEM, DFIR…), las filtra y las publica en una web sencilla.
+Recoge ofertas de empleo de ciberseguridad y sistemas e IT (perfil ASIR), las filtra y las muestra en una web con filtros de búsqueda, antigüedad y España.
 
 ```
 GitHub Actions (cron 08:00 y 15:00 UTC)
-   └─ obtenerMultiples.js → fuentes (RSS, Tecnoempleo/Puppeteer) → filtro + deduplicado
-          └─ POST /actualizar (token) ─▶ backend.js en Render ─▶ data.json
-                                              └─ GET /api/ofertas ─▶ index.html
+   └─ obtenerMultiples.js → fuentes (Get on Board, Himalayas, Tecnoempleo) → filtro + deduplicado
+          └─ out/data.json ─▶ commit en la rama "datos" ─▶ raw.githubusercontent.com
+                                                              └─ index.html (lee data.json)
 ```
 
-## Configuración
-| Dónde | Variable | Para qué |
-|---|---|---|
-| Render | `API_TOKEN` | Token que autoriza `POST /actualizar` (sin él se rechaza todo) |
-| GitHub Secrets | `API_TOKEN` | El mismo valor |
-| GitHub Secrets | `URL_BACKEND` | `https://<tu-servicio>.onrender.com/actualizar` |
-| GitHub Secrets | `URL_BASE` | `https://<tu-servicio>.onrender.com` (para keep-alive) |
+Los datos viven en la rama `datos` del propio repositorio, no en ningún servidor: no se pierden al
+dormirse o redesplegarse un servicio.
 
-Puppeteer está en `devDependencies`: Render (`NODE_ENV=production`) no descarga Chrome; Actions sí.
+## Configuración
+No hace falta ningún secreto. El workflow usa el `GITHUB_TOKEN` automático (`permissions: contents: write`).
+
+La web (`index.html`) puede servirse desde:
+- **GitHub Pages**: Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`.
+- **Render** (`backend.js`), si ya lo tienes desplegado: sirve `index.html` y sigue funcionando.
 
 ## Desarrollo
 ```bash
 npm install
-npm test                       # tests del filtro
-API_TOKEN=secreto npm start    # servidor en :3000
-npm run scrape                 # ejecuta el scraping (necesita URL_BACKEND y API_TOKEN)
+npm test                 # tests del filtro y la detección de España
+npm run scrape           # genera out/data.json
 ```
 
-## Limitaciones conocidas
-- El disco de Render gratuito es efímero: `data.json` se pierde al redeployar; el siguiente cron lo regenera.
+## Notas
+- Si ninguna fuente responde, el script falla (el workflow se pone en rojo) y no se toca la rama `datos`.
+- Si hay datos pero ninguna oferta relevante, se conservan las ofertas anteriores.
+- `backend.js` y su endpoint `/actualizar` quedan como código heredado: ya no se usan para guardar datos.

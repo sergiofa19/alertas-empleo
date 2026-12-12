@@ -68,10 +68,19 @@ async function obtenerRSS() {
         const enlace = texto(it.link) || texto(it.url) || texto(it.guid);
         if (!titulo || !/^https?:\/\//i.test(enlace)) continue;
 
-        // Ubicación: primer campo del feed que parezca de lugar (los feeds no son homogéneos).
-        const lugar = texto(it.location) || texto(it.country) || texto(it.countries) || texto(it.city) || texto(it.region) || texto(it['g:location']);
+        // Ubicación: Get on Board trae city/region/country por separado; otros feeds, location.
+        const partes = [texto(it.city), texto(it.region), texto(it.country)].filter(Boolean);
+        const lugar = partes.length ? [...new Set(partes)].join(', ') : texto(it.location) || texto(it.countries) || texto(it['g:location']);
         const descripcion = sinHtml(texto(it.description) || texto(it.summary) || texto(it.content)).slice(0, 400);
         const t = Date.parse(texto(it.pubdate) || texto(it.published) || texto(it.updated) || texto(it.date));
+        // Ofertas caducadas (campo "expire" de Get on Board): se descartan.
+        const caduca = Date.parse(texto(it.expire));
+        if (!Number.isNaN(caduca) && caduca < Date.now()) continue;
+        // El país puede venir como código ISO ("ES") o por nombre; con "ES" suelto el regex no basta.
+        const pais = texto(it.country).trim().toUpperCase();
+        // Si el feed trae ubicación estructurada, decide ella; la descripción solo se usa sin ubicación
+        // (evita marcar como España una oferta remota cuyo texto menciona una ciudad).
+        const enEspana = pais === 'ES' || esEspana(partes.length ? lugar : `${lugar} ${titulo} ${descripcion}`);
 
         ofertas.push({
           titulo,
@@ -81,7 +90,7 @@ async function obtenerRSS() {
           fuente: new URL(url).hostname.replace(/^www\./, ''),
           // Sin fecha real → vacío (antes se ponía "ahora" y todo parecía recién publicado).
           fecha: Number.isNaN(t) ? '' : new Date(t).toISOString(),
-          esEspana: esEspana(`${lugar} ${titulo} ${descripcion}`)
+          esEspana: enEspana
         });
         n++;
       }

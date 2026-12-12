@@ -6,7 +6,11 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # necesario para publicar data.json en la rama "datos"
+
+concurrency:
+  group: cron-alertas
+  cancel-in-progress: false
 
 jobs:
   scraping:
@@ -17,11 +21,30 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      # npm install ya descarga Chrome para puppeteer; el paso extra "browsers install" sobraba.
       - run: npm install
       - run: npm test
-      - name: Ejecutar orquestador de ofertas
+      - name: Recoger ofertas
         run: node obtenerMultiples.js
-        env:
-          URL_BACKEND: ${{ secrets.URL_BACKEND }}
-          API_TOKEN: ${{ secrets.API_TOKEN }}
+
+      - name: Publicar en la rama datos
+        if: hashFiles('out/data.json') != ''
+        run: |
+          set -e
+          cp out/data.json "$RUNNER_TEMP/data.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin datos >/dev/null 2>&1; then
+            git fetch --depth=1 origin datos
+            git checkout -q -B datos FETCH_HEAD
+          else
+            git checkout -q --orphan datos
+            git rm -rf -q .
+          fi
+          cp "$RUNNER_TEMP/data.json" data.json
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios en las ofertas."
+          else
+            git commit -q -m "Actualizar ofertas $(date -u '+%Y-%m-%d %H:%M') UTC"
+            git push origin datos
+          fi
