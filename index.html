@@ -127,13 +127,14 @@
   <div class="contador" id="contador"></div>
 
   <div id="contenedor-ofertas">
-    <p class="estado">⏳ Cargando ofertas... (Si Render está dormido, puede tardar unos segundos)</p>
+    <p class="estado">⏳ Cargando ofertas…</p>
   </div>
 
   <p class="pie">Fuentes: <a href="https://www.getonbrd.com" target="_blank" rel="noopener noreferrer">Get on Board</a> · <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer">Himalayas</a></p>
 
   <script>
-    const API_URL = 'https://alertas-empleo.onrender.com/api/ofertas';
+    // Las ofertas las publica el cron en la rama "datos" del repo (no dependen de ningún servidor).
+    const API_URL = 'https://raw.githubusercontent.com/sergiofa19/alertas-empleo/datos/data.json';
     const DIA = 24 * 60 * 60 * 1000;
     let ofertas = [];
 
@@ -235,7 +236,7 @@
         pintar();
       } catch (error) {
         console.error('Error al cargar ofertas:', error);
-        contenedor.innerHTML = '<p class="estado">❌ Error al conectar con el servidor. Revisa que Render esté activo.</p>';
+        contenedor.innerHTML = '<p class="estado">❌ No se han podido cargar las ofertas. Inténtalo de nuevo en unos minutos.</p>';
       }
     }
 
