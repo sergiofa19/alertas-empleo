@@ -1,5 +1,65 @@
 [
   {
+    "titulo": "Security Analyst 2nd Lvl (m/w/d)",
+    "empresa": "water IT Security GmbH",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-13T21:28:03.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Information Security Analyst",
+    "empresa": "Mercor",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/mercor/jobs/information-security-analyst?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-13T17:00:42.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Cybersecurity Engineer",
+    "empresa": "Abast",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/abast/jobs/cybersecurity-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-13T14:18:30.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Cloud Network Engineer (Teletrabajo)",
+    "empresa": "Grupo NS",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/cloud-network-engineer-teletrabajo?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-13T12:55:32.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "System Administrator / SysAdmin – Linux, Kubernetes & Cloud",
+    "empresa": "Septeo",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/septeo-fr/jobs/system-administrator-sysadmin-linux-kubernetes-cloud?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-13T05:55:12.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
     "titulo": "Ingeniero/a Cloud & DevOps AWS Kubernetes (100% Remoto)",
     "empresa": "knowmad mood",
     "ubicacion": "Remoto (España)",
@@ -30,18 +90,6 @@
     "enlace": "https://himalayas.app/companies/abast/jobs/project-manager-ciberseguridad?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-12-12T19:28:30.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Security Analyst 2nd Lvl (m/w/d)",
-    "empresa": "water IT Security GmbH",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-12T17:27:55.000Z",
     "esEspana": true,
     "categorias": [
       "seguridad"
@@ -158,7 +206,7 @@
   {
     "titulo": "DevOps / Platform Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Venezuela, Suriname, Uruguay, Honduras, Costa Rica, Mexico , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-platform-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-11T22:57:26.000Z",
@@ -264,18 +312,6 @@
     ]
   },
   {
-    "titulo": "Senior DevOps Engineer",
-    "empresa": "Juakali",
-    "ubicacion": "Remoto (mundial)",
-    "enlace": "https://himalayas.app/companies/juakali/jobs/senior-devops-engineer?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-11T03:58:00.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Cybersecurity Expert",
     "empresa": "micro1",
     "ubicacion": "Remoto (mundial)",
@@ -318,18 +354,6 @@
     "enlace": "https://himalayas.app/companies/grupo-ns/jobs/network-engineer-teletrabajo?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-12-10T11:44:12.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "JR-212901 IT Support Specialist",
-    "empresa": "Customertimes",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/customertimes/jobs/jr-212901-it-support-specialist?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-10T06:05:17.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
@@ -595,18 +619,6 @@
     "enlace": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-12-01T17:02:14.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Information Security Analyst",
-    "empresa": "Mercor",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/mercor/jobs/information-security-analyst?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-01T16:49:53.000Z",
     "esEspana": true,
     "categorias": [
       "seguridad"
@@ -1084,7 +1096,7 @@
   {
     "titulo": "AI Infrastructure Platform Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Venezuela, Suriname, Uruguay, Honduras, Costa Rica, Mexico , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ai-infrastructure-platform-engineer-niuro-remote-e893",
     "fuente": "getonbrd.com",
     "fecha": "2026-10-15T19:06:08.000Z",
