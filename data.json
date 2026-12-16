@@ -1,5 +1,77 @@
 [
   {
+    "titulo": "Software Engineer - Platform Team  - C++ on Linux - Fully remote",
+    "empresa": "Arista Networks",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/arista-networks/jobs/software-engineer-platform-team-c-on-linux-fully-remote-3252321630?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-16T01:58:22.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Infrastructure Engineer Level 3 (Windows & VMWare)",
+    "empresa": "Interfell",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica , Chile",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/infrastructure-engineer-level-3-windows-vmware-interfell-remote",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-15T21:12:57.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Network Engineer (Level 2)",
+    "empresa": "Interfell",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica , Chile",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/network-engineer-level-2-interfell-remote",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-15T20:51:24.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Líder Técnico de Ciberseguridad",
+    "empresa": "Lisit",
+    "ubicacion": "Santiago, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/lider-tecnico-de-ciberseguridad-lisit-santiago",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-15T16:38:30.000Z",
+    "esEspana": false,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Project Manager Senior de Ciberseguridad",
+    "empresa": "Factor IT",
+    "ubicacion": "Bogotá, Colombia",
+    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/project-manager-senior-de-ciberseguridad-factor-it-bogota",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-15T14:12:44.000Z",
+    "esEspana": false,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Azure Infrastructure & Cloud Administrator",
+    "empresa": "Prodware Netherlands",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/prodware-netherlands/jobs/azure-infrastructure-cloud-administrator?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-15T08:44:01.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
     "titulo": "Ingeniero Infraestructura IT/Ot Onpremise & Cloud",
     "empresa": "Agrosuper",
     "ubicacion": "Rancagua, Chile",
@@ -348,18 +420,6 @@
     ]
   },
   {
-    "titulo": "Senior DevOps Engineer – Google Cloud (Part-time, Remote, CET)",
-    "empresa": "DVT",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/dvt-co/jobs/senior-devops-engineer-google-cloud-part-time-remote-cet?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-10T07:28:46.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "JR-212901 IT Support Specialist",
     "empresa": "Customertimes",
     "ubicacion": "Remoto (España)",
@@ -540,30 +600,6 @@
     ]
   },
   {
-    "titulo": "Project Manager Senior de Ciberseguridad",
-    "empresa": "Factor IT",
-    "ubicacion": "Bogotá, Colombia",
-    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/project-manager-senior-de-ciberseguridad-factor-it-bogota",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-12-02T20:35:16.000Z",
-    "esEspana": false,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Professional Services Principal Consultant - Incident Response",
-    "empresa": "Crowdstrike",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/crowdstrike/jobs/professional-services-principal-consultant-incident-response?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-02T07:59:06.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
     "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
     "empresa": "Mercor",
     "ubicacion": "Remoto (España)",
@@ -573,6 +609,18 @@
     "esEspana": true,
     "categorias": [
       "seguridad"
+    ]
+  },
+  {
+    "titulo": "Systems Engineer",
+    "empresa": "HBX Group",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/hbx-group/jobs/systems-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-01T16:59:02.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
     ]
   },
   {
@@ -847,18 +895,6 @@
     "enlace": "https://himalayas.app/companies/twtspain/jobs/cybersecurity-it-specialist-eu-100-remote-international-client?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-11-19T17:02:03.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Data Engineer – Ciberseguridad",
-    "empresa": "TECDATA ENGINEERING",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/data-engineer-ciberseguridad?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-19T16:46:25.000Z",
     "esEspana": true,
     "categorias": [
       "seguridad"
