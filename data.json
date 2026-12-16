@@ -1,5 +1,77 @@
 [
   {
+    "titulo": "Especialista de Ciberseguridad",
+    "empresa": "GeoVictoria",
+    "ubicacion": "Santiago, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/especialista-de-ciberseguridad-geovictoria-santiago",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-16T16:50:33.000Z",
+    "esEspana": false,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "SOC Technician (IAM)",
+    "empresa": "knowmad mood",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/buzzmn/jobs/soc-technician-iam?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-16T14:16:24.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Operador/a de Sistemas Linux",
+    "empresa": "SCI Serviclients",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/sci-serviclients/jobs/operador-a-de-sistemas-linux?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-16T13:57:05.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Ingeniero/a DevOps Senior | GCP",
+    "empresa": "3IT",
+    "ubicacion": "Santiago, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ingeniero-a-devops-senior-gcp-3it-santiago-75f9",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-16T13:21:41.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Gestor/a de Servicios de Criptografía – Ciberseguridad | Sector Bancario (Remoto",
+    "empresa": "Fistrek",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/fistrek/jobs/gestor-a-de-servicios-de-criptografia-ciberseguridad-sector-bancario-remoto?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-16T09:25:09.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Security Analyst 2nd Lvl (m/w/d)",
+    "empresa": "water IT Security GmbH",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-16T06:27:28.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
     "titulo": "Software Engineer - Platform Team  - C++ on Linux - Fully remote",
     "empresa": "Arista Networks",
     "ubicacion": "Remoto (España)",
@@ -19,6 +91,18 @@
     "fuente": "getonbrd.com",
     "fecha": "2026-12-15T21:12:57.000Z",
     "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Infrastructure Security Engineer",
+    "empresa": "lemon.io",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/lemon-io/jobs/infrastructure-security-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-15T20:57:35.000Z",
+    "esEspana": true,
     "categorias": [
       "sistemas"
     ]
@@ -86,7 +170,7 @@
   {
     "titulo": "Lead AWS Infrastructure Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Mexico , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/lead-aws-infrastructure-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T21:50:21.000Z",
@@ -110,7 +194,7 @@
   {
     "titulo": "DevOps Engineer",
     "empresa": "Improving",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Venezuela, Ecuador, Suriname, French Guiana, Bolivia, Uruguay, Brazil, Guyana, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Venezuela, Ecuador, Suriname, French Guiana, Uruguay, Bolivia, Brazil, Guyana, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-engineer-improving-remote-95dc",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T20:37:14.000Z",
@@ -264,18 +348,6 @@
     ]
   },
   {
-    "titulo": "Senior Kubernetes (SRE)",
-    "empresa": "Logicalis Spain",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/logicalis-com/jobs/senior-kubernetes-sre?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-12T07:58:43.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Cyber Incident Response Manager",
     "empresa": "Fever",
     "ubicacion": "Remoto (España)",
@@ -288,36 +360,12 @@
     ]
   },
   {
-    "titulo": "DevOps Architect",
-    "empresa": "Logicalis Spain",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/logicalis-com/jobs/devops-architect-2374655824?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-12T04:20:34.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Senior Azure DevOps Engineer",
     "empresa": "Magnet",
     "ubicacion": "Santiago, Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-azure-senior-magnet-santiago",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-12T04:11:17.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "DevOps / Platform Engineer",
-    "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Mexico , Chile",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-platform-engineer-niuro-remote",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-12-11T22:57:26.000Z",
     "esEspana": false,
     "categorias": [
       "sistemas"
@@ -432,18 +480,6 @@
     ]
   },
   {
-    "titulo": "Técnico/a de Virtualización VMware N2 | Remoto",
-    "empresa": "Experience IT",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/experience-it/jobs/tecnico-a-de-virtualizacion-vmware-n2-remoto?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-10T02:33:49.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Ingeniero/a DevOps – Plataforma de Datos (AWS)",
     "empresa": "WiTi",
     "ubicacion": "Santiago, Chile",
@@ -528,18 +564,6 @@
     ]
   },
   {
-    "titulo": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
-    "empresa": "Affirm",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/affirm/jobs/senior-site-reliability-engineer-sre-platform-reliability?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-05T17:26:21.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "SR. MANAGER SOLUTION SALES, DATA CENTER - EUROPE (Blagnac, FR, 31700)",
     "empresa": "Belden, Inc",
     "ubicacion": "Remoto (España)",
@@ -588,18 +612,6 @@
     ]
   },
   {
-    "titulo": "Senior Cybersecurity Engineer (CTF, Ethical Hacking, Reversing & Antibot Enginee",
-    "empresa": "NielsenIQ",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/nielseniq/jobs/senior-cybersecurity-engineer-ctf-ethical-hacking-reversing-antibot-enginee?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-03T12:11:50.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
     "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
     "empresa": "Mercor",
     "ubicacion": "Remoto (España)",
@@ -609,18 +621,6 @@
     "esEspana": true,
     "categorias": [
       "seguridad"
-    ]
-  },
-  {
-    "titulo": "Systems Engineer",
-    "empresa": "HBX Group",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/hbx-group/jobs/systems-engineer?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-01T16:59:02.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
     ]
   },
   {
@@ -889,18 +889,6 @@
     ]
   },
   {
-    "titulo": "Cybersecurity IT Specialist, EU (100% remote) - International client",
-    "empresa": "Twtspain",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/twtspain/jobs/cybersecurity-it-specialist-eu-100-remote-international-client?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-19T17:02:03.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
     "titulo": "SOC Lead (08:00–17:00 UTC)",
     "empresa": "UBQ Group",
     "ubicacion": "Remoto (España)",
@@ -967,18 +955,6 @@
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/core-network-engineer-telecommunications-niuro-san-jose",
     "fuente": "getonbrd.com",
     "fecha": "2026-11-09T22:32:53.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Access Network Engineer (Gpon/Ftth)",
-    "empresa": "Niuro",
-    "ubicacion": "San Salvador, El Salvador",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/access-network-engineer-gpon-ftth-niuro-san-salvador",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-11-09T18:36:14.000Z",
     "esEspana": false,
     "categorias": [
       "sistemas"
@@ -1084,7 +1060,7 @@
   {
     "titulo": "AI Infrastructure Platform Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Mexico , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ai-infrastructure-platform-engineer-niuro-remote-e893",
     "fuente": "getonbrd.com",
     "fecha": "2026-10-15T19:06:08.000Z",
