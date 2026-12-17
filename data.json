@@ -1,5 +1,90 @@
 [
   {
+    "titulo": "Senior Cybersecurity Engineer (Infrastructure)",
+    "empresa": "FYUL",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/fyul/jobs/senior-cybersecurity-engineer-infrastructure?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-17T01:12:52.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad",
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "DevOps Senior",
+    "empresa": "CoyanServices",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Venezuela, Ecuador, Suriname, French Guiana, Uruguay, Bolivia, Brazil, Guyana, Falkland Islands (Malvinas) , Chile",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-senior-coyanservices-remote-b248",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-16T23:31:21.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Responsable de Servicios IAM/PAM – Ciberseguridad | Sector Bancario (Remoto)",
+    "empresa": "Fistrek",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/fistrek/jobs/responsable-de-servicios-iam-pam-ciberseguridad-sector-bancario-remoto?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-16T23:03:51.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "DevOps / Platform Engineer (on Site Denver)",
+    "empresa": "Niuro",
+    "ubicacion": "Denver, CO, United States",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-platform-engineer-on-site-denver-niuro-denver-co",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-16T22:02:13.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Cybersecurity Control Auditor",
+    "empresa": "TECDATA ENGINEERING",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/cybersecurity-control-auditor?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-16T21:56:59.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Senior Purple Team & DFIR Engineer",
+    "empresa": "Stellenangebote",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/stellenangebote/jobs/senior-purple-team-dfir-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-16T21:49:40.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Ingeniero/a SIEM – Ciberseguridad",
+    "empresa": "Fistrek",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/fistrek/jobs/ingeniero-a-siem-ciberseguridad?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-16T20:27:17.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
     "titulo": "Especialista de Ciberseguridad",
     "empresa": "GeoVictoria",
     "ubicacion": "Santiago, Chile",
@@ -54,18 +139,6 @@
     "enlace": "https://himalayas.app/companies/fistrek/jobs/gestor-a-de-servicios-de-criptografia-ciberseguridad-sector-bancario-remoto?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-12-16T09:25:09.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Security Analyst 2nd Lvl (m/w/d)",
-    "empresa": "water IT Security GmbH",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-16T06:27:28.000Z",
     "esEspana": true,
     "categorias": [
       "seguridad"
@@ -170,7 +243,7 @@
   {
     "titulo": "Lead AWS Infrastructure Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Venezuela, Suriname, Uruguay, Honduras, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/lead-aws-infrastructure-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T21:50:21.000Z",
@@ -276,18 +349,6 @@
     ]
   },
   {
-    "titulo": "System Administrator / SysAdmin – Linux, Kubernetes & Cloud",
-    "empresa": "Septeo",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/septeo-fr/jobs/system-administrator-sysadmin-linux-kubernetes-cloud?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-13T05:55:12.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Ingeniero/a Cloud & DevOps AWS Kubernetes (100% Remoto)",
     "empresa": "knowmad mood",
     "ubicacion": "Remoto (España)",
@@ -381,18 +442,6 @@
     "esEspana": false,
     "categorias": [
       "sistemas"
-    ]
-  },
-  {
-    "titulo": "Consultor/a de Seguridad – DLP & Threat Prevention",
-    "empresa": "TECDATA ENGINEERING",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/consultor-a-de-seguridad-dlp-threat-prevention?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-11T19:04:19.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
     ]
   },
   {
@@ -558,18 +607,6 @@
     "enlace": "https://himalayas.app/companies/fp-markets/jobs/system-administrator-helpdesk-engineer-1474921135?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-12-06T22:15:38.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "SR. MANAGER SOLUTION SALES, DATA CENTER - EUROPE (Blagnac, FR, 31700)",
-    "empresa": "Belden, Inc",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/belden-inc/jobs/sr-manager-solution-sales-data-center-europe-blagnac-fr-31700?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-05T03:08:10.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
@@ -852,31 +889,6 @@
     ]
   },
   {
-    "titulo": "Senior Cybersecurity Engineer (Infrastructure)",
-    "empresa": "FYUL",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/fyul/jobs/senior-cybersecurity-engineer-infrastructure?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-19T17:17:32.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad",
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Technical Support Representative - EMEA",
-    "empresa": "Foundant Technologies",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/foundant-technologies/jobs/technical-support-representative-emea?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-19T17:16:59.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "AI and Cloud Security Analyst",
     "empresa": "TD SYNNEX",
     "ubicacion": "Remoto (España)",
@@ -1060,7 +1072,7 @@
   {
     "titulo": "AI Infrastructure Platform Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Brazil, Guyana, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Venezuela, Suriname, Uruguay, Honduras, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ai-infrastructure-platform-engineer-niuro-remote-e893",
     "fuente": "getonbrd.com",
     "fecha": "2026-10-15T19:06:08.000Z",
