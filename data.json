@@ -421,18 +421,6 @@
     ]
   },
   {
-    "titulo": "Cyber Incident Response Manager",
-    "empresa": "Fever",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/fever/jobs/cyber-incident-response-manager-8131082543?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-12T05:32:25.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
     "titulo": "Senior Azure DevOps Engineer",
     "empresa": "Magnet",
     "ubicacion": "Santiago, Chile",
@@ -440,6 +428,18 @@
     "fuente": "getonbrd.com",
     "fecha": "2026-12-12T04:11:17.000Z",
     "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Infrastructure & Automation Engineer",
+    "empresa": "Excelia, SL",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/excelia-sl/jobs/infrastructure-automation-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T03:58:56.000Z",
+    "esEspana": true,
     "categorias": [
       "sistemas"
     ]
@@ -463,18 +463,6 @@
     "enlace": "https://www.getonbrd.com/jobs/customer-support/soporte-microinformatica-part-time-lisit-santiago",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-11T18:14:06.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Level 2 Help Desk Technician",
-    "empresa": "Pacific Cloud Cyber",
-    "ubicacion": "Mexico",
-    "enlace": "https://www.getonbrd.com/jobs/technical-support/level-2-help-desk-technician-pacific-cloud-cyber-remote",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-12-11T16:41:56.000Z",
     "esEspana": false,
     "categorias": [
       "sistemas"
@@ -931,18 +919,6 @@
     "enlace": "https://himalayas.app/companies/acronis/jobs/it-help-desk-technician?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-11-19T16:42:08.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Técnico de Operaciones IT / Application Support (Infraestructura y Sistemas)",
-    "empresa": "IRIUM",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/irium/jobs/tecnico-de-operaciones-it-application-support-infraestructura-y-sistemas?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-19T16:40:17.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
