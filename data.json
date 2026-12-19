@@ -1,23 +1,59 @@
 [
   {
-    "titulo": "Infrastructure Engineer",
-    "empresa": "Dropsolid",
+    "titulo": "SOC Analyst L2 (N2)  (100% Remoto)",
+    "empresa": "knowmad mood",
     "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/dropsolid/jobs/infrastructure-engineer?utm_source=api",
+    "enlace": "https://himalayas.app/companies/buzzmn/jobs/soc-analyst-l2-n2-100-remoto?utm_source=api",
     "fuente": "Himalayas",
-    "fecha": "2026-12-19T05:19:15.000Z",
+    "fecha": "2026-12-19T17:46:29.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "SOC Analyst L1 (N1)  (100% Remoto)",
+    "empresa": "knowmad mood",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/buzzmn/jobs/soc-analyst-l1-n1-100-remoto?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-19T17:45:26.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Cybersecurity Analyst – AI & Automation (Embedded Specialist)",
+    "empresa": "Bonapolia",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/bonapolia/jobs/cybersecurity-analyst-ai-automation-embedded-specialist?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-19T17:42:11.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Administrador/a Linux Senior | Kubernetes / OpenShift",
+    "empresa": "IRIUM",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/irium/jobs/administrador-a-linux-senior-kubernetes-openshift?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-19T14:41:21.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
     ]
   },
   {
-    "titulo": "Técnico/a de Sistemas Windows PowerShell VMware",
-    "empresa": "Grupo NS",
+    "titulo": "Infrastructure Engineer",
+    "empresa": "Dropsolid",
     "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/tecnico-a-de-sistemas-windows-powershell-vmware?utm_source=api",
+    "enlace": "https://himalayas.app/companies/dropsolid/jobs/infrastructure-engineer?utm_source=api",
     "fuente": "Himalayas",
-    "fecha": "2026-12-19T01:41:20.000Z",
+    "fecha": "2026-12-19T05:19:15.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
@@ -721,18 +757,6 @@
     ]
   },
   {
-    "titulo": "Analista L2 para SOC",
-    "empresa": "Devoteam",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/devoteam/jobs/analista-l2-para-soc?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-30T17:11:16.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
     "titulo": "Service Desk Agent (Deutsch, Französisch, Remote, EU) (m/w/d)",
     "empresa": "D-ploy",
     "ubicacion": "Remoto (España)",
@@ -871,18 +895,6 @@
     "enlace": "https://himalayas.app/companies/td-synnex/jobs/ai-and-cloud-security-analyst?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-11-19T17:05:01.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Cybersecurity IT Specialist, EU (100% remote) - International client",
-    "empresa": "Twtspain",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/twtspain/jobs/cybersecurity-it-specialist-eu-100-remote-international-client?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-19T17:02:03.000Z",
     "esEspana": true,
     "categorias": [
       "seguridad"
