@@ -1,5 +1,41 @@
 [
   {
+    "titulo": "Analista de Soporte Informático",
+    "empresa": "Lisit",
+    "ubicacion": "Maule or Talca, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/technical-support/analista-de-soporte-informatico-lisit-maule-talca",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-22T13:58:05.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Administrador/a de Sistemas Linux/Unix Senior",
+    "empresa": "Logicalis Spain",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/logicalis-com/jobs/administrador-a-de-sistemas-linux-unix-senior?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-22T12:54:05.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Administrador de Sistemas",
+    "empresa": "BICE VIDA",
+    "ubicacion": "Santiago, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/administrador-de-sistemas-bice-vida-santiago",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-21T23:02:20.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
     "titulo": "Ingeniero de Infraestructura Windows",
     "empresa": "Lisit",
     "ubicacion": "Santiago, Chile",
@@ -164,19 +200,6 @@
     "fecha": "2026-12-17T14:53:14.000Z",
     "esEspana": false,
     "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Senior Cybersecurity Engineer (Infrastructure)",
-    "empresa": "FYUL",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/fyul/jobs/senior-cybersecurity-engineer-infrastructure?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-17T01:12:52.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad",
       "sistemas"
     ]
   },
@@ -411,7 +434,7 @@
   {
     "titulo": "Lead AWS Infrastructure Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica, Mexico , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/lead-aws-infrastructure-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T21:50:21.000Z",
@@ -475,18 +498,6 @@
     "enlace": "https://himalayas.app/companies/itproposal/jobs/nutanix-engineer-networking-it-support-engineer-ceuta-and-melilla?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-12-14T05:16:05.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Key User Service Desk",
-    "empresa": "q.beyond Ibérica S.L.",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/q-beyond-iberica-s-l/jobs/key-user-service-desk?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-14T02:37:48.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
@@ -733,18 +744,6 @@
     ]
   },
   {
-    "titulo": "NetSuite Systems Administrator",
-    "empresa": "DoiT International",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/doit-international/jobs/netsuite-systems-administrator-2488761686?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-01T16:38:57.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Cybersecurity Specialist - AI Systems",
     "empresa": "Mercor",
     "ubicacion": "Remoto (España)",
@@ -790,18 +789,6 @@
     "esEspana": false,
     "categorias": [
       "seguridad"
-    ]
-  },
-  {
-    "titulo": "Infrastructure and Security Engineer",
-    "empresa": "Improving",
-    "ubicacion": "Peru, Colombia, Chile , Argentina",
-    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/ingeniero-de-infraestructura-y-seguridad-improving-remote",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-11-30T20:07:34.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
     ]
   },
   {
@@ -985,6 +972,18 @@
     ]
   },
   {
+    "titulo": "IT Support Specialist",
+    "empresa": "Boundless Life",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/boundless-life/jobs/it-support-specialist?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-11-12T17:27:42.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
     "titulo": "Cybersecurity Lead",
     "empresa": "Cumplo",
     "ubicacion": "Santiago, Chile",
@@ -1053,18 +1052,6 @@
     "fuente": "getonbrd.com",
     "fecha": "2026-11-03T20:55:06.000Z",
     "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Técnico Helpdesk 2",
-    "empresa": "We are Tims",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/we-are-tims/jobs/tecnico-helpdesk-2?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-01T11:54:59.000Z",
-    "esEspana": true,
     "categorias": [
       "sistemas"
     ]
