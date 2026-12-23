@@ -1,5 +1,90 @@
 [
   {
+    "titulo": "Ingeniero/a SRE",
+    "empresa": "MetroMuv",
+    "ubicacion": "Santiago, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ingeniero-a-sre-metromuv-santiago",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-23T14:18:34.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Middle DevOps | TechCore",
+    "empresa": "Boosta",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/boosta/jobs/middle-devops-techcore?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-23T11:22:32.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Ingeniero de Redes y Ciberseguridad",
+    "empresa": "Lisit",
+    "ubicacion": "Puerto Montt, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/ingeniero-de-redes-y-ciberseguridad-lisit-puerto-montt",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-23T00:00:19.000Z",
+    "esEspana": false,
+    "categorias": [
+      "seguridad",
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Técnico Helpdesk 2",
+    "empresa": "We are Tims",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/we-are-tims/jobs/tecnico-helpdesk-2?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-22T19:31:34.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Security Analyst 2nd Lvl (m/w/d)",
+    "empresa": "water IT Security GmbH",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-22T18:17:12.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Analista de Tecnología y Ciberseguridad",
+    "empresa": "HF Solutions",
+    "ubicacion": "Santiago, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/analista-de-tecnologia-y-ciberseguridad-hf-solutions-santiago",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-22T17:51:26.000Z",
+    "esEspana": false,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Senior GRC & Cybersecurity Consultant – 100% Remoto",
+    "empresa": "TECDATA ENGINEERING",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/senior-grc-cybersecurity-consultant-100-remoto?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-22T17:45:14.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
     "titulo": "Analista de Soporte Informático",
     "empresa": "Lisit",
     "ubicacion": "Maule or Talca, Chile",
@@ -206,49 +291,13 @@
   {
     "titulo": "DevOps Senior",
     "empresa": "CoyanServices",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Venezuela, Ecuador, French Guiana, Bolivia, Uruguay, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Ecuador, Venezuela, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-senior-coyanservices-remote-b248",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-16T23:31:21.000Z",
     "esEspana": false,
     "categorias": [
       "sistemas"
-    ]
-  },
-  {
-    "titulo": "Responsable de Servicios IAM/PAM – Ciberseguridad | Sector Bancario (Remoto)",
-    "empresa": "Fistrek",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/fistrek/jobs/responsable-de-servicios-iam-pam-ciberseguridad-sector-bancario-remoto?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-16T23:03:51.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "DevOps / Platform Engineer (on Site Denver)",
-    "empresa": "Niuro",
-    "ubicacion": "Denver, CO, United States",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-platform-engineer-on-site-denver-niuro-denver-co",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-12-16T22:02:13.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Cybersecurity Control Auditor",
-    "empresa": "TECDATA ENGINEERING",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/cybersecurity-control-auditor?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-16T21:56:59.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
     ]
   },
   {
@@ -319,18 +368,6 @@
     "fuente": "Himalayas",
     "fecha": "2026-12-16T13:57:05.000Z",
     "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Ingeniero/a DevOps Senior | GCP",
-    "empresa": "3IT",
-    "ubicacion": "Santiago, Chile",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ingeniero-a-devops-senior-gcp-3it-santiago-75f9",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-12-16T13:21:41.000Z",
-    "esEspana": false,
     "categorias": [
       "sistemas"
     ]
@@ -434,7 +471,7 @@
   {
     "titulo": "Lead AWS Infrastructure Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica, Chile , Mexico",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Uruguay, Honduras, Costa Rica, Mexico , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/lead-aws-infrastructure-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T21:50:21.000Z",
@@ -458,7 +495,7 @@
   {
     "titulo": "DevOps Engineer",
     "empresa": "Improving",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Venezuela, Ecuador, French Guiana, Bolivia, Uruguay, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Ecuador, Venezuela, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-engineer-improving-remote-95dc",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T20:37:14.000Z",
@@ -570,18 +607,6 @@
     "enlace": "https://www.getonbrd.com/jobs/customer-support/soporte-microinformatica-part-time-lisit-santiago",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-11T18:14:06.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Ingeniero/a DevOps (PostgreSQL y Monitoreo)",
-    "empresa": "Lisit",
-    "ubicacion": "Santiago, Chile",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ingeniero-a-devops-postgresql-y-monitoreo-lisit-santiago",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-12-10T18:31:34.000Z",
     "esEspana": false,
     "categorias": [
       "sistemas"
@@ -748,18 +773,6 @@
     "empresa": "Mercor",
     "ubicacion": "Remoto (España)",
     "enlace": "https://himalayas.app/companies/mercor/jobs/cybersecurity-specialist-ai-systems-7781685626?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-01T01:27:28.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
-    "empresa": "Mercor",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time-2348103029?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-12-01T01:27:28.000Z",
     "esEspana": true,
@@ -967,18 +980,6 @@
     "fuente": "getonbrd.com",
     "fecha": "2026-11-16T21:25:34.000Z",
     "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "IT Support Specialist",
-    "empresa": "Boundless Life",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/boundless-life/jobs/it-support-specialist?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-12T17:27:42.000Z",
-    "esEspana": true,
     "categorias": [
       "sistemas"
     ]
