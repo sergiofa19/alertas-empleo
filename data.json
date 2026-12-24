@@ -1,5 +1,41 @@
 [
   {
+    "titulo": "Junior System Administrator",
+    "empresa": "Valsoft Corporation",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/valsoft-corporation/jobs/junior-system-administrator?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-24T10:15:46.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Cybersecurity Incident Response Senior",
+    "empresa": "TECDATA ENGINEERING",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/cybersecurity-incident-response-senior?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-23T18:58:02.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Technical Support Engineer",
+    "empresa": "Sigma Software",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/sigma-software-e561c036-16e4-4b2c-aa28-a33af9f3750b/jobs/technical-support-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-23T16:22:47.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
     "titulo": "Ingeniero/a SRE",
     "empresa": "MetroMuv",
     "ubicacion": "Santiago, Chile",
@@ -49,18 +85,6 @@
     ]
   },
   {
-    "titulo": "Security Analyst 2nd Lvl (m/w/d)",
-    "empresa": "water IT Security GmbH",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-22T18:17:12.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
     "titulo": "Analista de Tecnología y Ciberseguridad",
     "empresa": "HF Solutions",
     "ubicacion": "Santiago, Chile",
@@ -103,6 +127,18 @@
     "enlace": "https://himalayas.app/companies/logicalis-com/jobs/administrador-a-de-sistemas-linux-unix-senior?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-12-22T12:54:05.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2",
+    "empresa": "Experience IT",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/experience-it/jobs/ingeniero-a-devops-junior-100-remoto-ingles-b2?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-22T03:40:52.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
@@ -205,6 +241,30 @@
     ]
   },
   {
+    "titulo": "AWS Cloud Platform Engineer / SRE Terraform",
+    "empresa": "Grupo NS",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/aws-cloud-platform-engineer-sre-terraform?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-20T00:53:12.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "DevOps Technician (Public Cloud AWS ). Inglés",
+    "empresa": "Grupo NS",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/devops-technician-public-cloud-aws-ingles?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-20T00:52:23.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
     "titulo": "Senior Cyber Incident Response Analyst",
     "empresa": "Integrity360",
     "ubicacion": "Remoto (España)",
@@ -265,12 +325,24 @@
     ]
   },
   {
-    "titulo": "Infrastructure Engineer",
-    "empresa": "Dropsolid",
+    "titulo": "Cisco Network Engineer (Teletrabajo)",
+    "empresa": "Grupo NS",
     "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/dropsolid/jobs/infrastructure-engineer?utm_source=api",
+    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/cisco-network-engineer-teletrabajo?utm_source=api",
     "fuente": "Himalayas",
-    "fecha": "2026-12-19T05:19:15.000Z",
+    "fecha": "2026-12-19T05:17:36.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Técnico/a de Sistemas Windows PowerShell VMware",
+    "empresa": "Grupo NS",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/tecnico-a-de-sistemas-windows-powershell-vmware?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-19T01:41:20.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
@@ -291,7 +363,7 @@
   {
     "titulo": "DevOps Senior",
     "empresa": "CoyanServices",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Ecuador, Venezuela, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Venezuela, Ecuador, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-senior-coyanservices-remote-b248",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-16T23:31:21.000Z",
@@ -358,18 +430,6 @@
     "esEspana": true,
     "categorias": [
       "seguridad"
-    ]
-  },
-  {
-    "titulo": "Operador/a de Sistemas Linux",
-    "empresa": "SCI Serviclients",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/sci-serviclients/jobs/operador-a-de-sistemas-linux?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-16T13:57:05.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
     ]
   },
   {
@@ -471,7 +531,7 @@
   {
     "titulo": "Lead AWS Infrastructure Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Uruguay, Honduras, Costa Rica, Mexico , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Suriname, Venezuela, Uruguay, Honduras, Costa Rica, Mexico , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/lead-aws-infrastructure-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T21:50:21.000Z",
@@ -495,7 +555,7 @@
   {
     "titulo": "DevOps Engineer",
     "empresa": "Improving",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Ecuador, Venezuela, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Venezuela, Ecuador, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-engineer-improving-remote-95dc",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T20:37:14.000Z",
@@ -512,18 +572,6 @@
     "fuente": "Himalayas",
     "fecha": "2026-12-14T13:49:54.000Z",
     "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Analista de Respuesta a Incidentes N2 (SOC)",
-    "empresa": "WiTi",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica , Chile",
-    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/analista-de-respuesta-a-incidentes-n2-soc-witi-remote",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-12-14T12:07:50.000Z",
-    "esEspana": false,
     "categorias": [
       "seguridad"
     ]
@@ -553,24 +601,36 @@
     ]
   },
   {
-    "titulo": "Técnico de Monitorización (Nagios)",
-    "empresa": "TECDATA ENGINEERING",
+    "titulo": "Cybersecurity Engineer",
+    "empresa": "Abast",
     "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/tecnico-de-monitorizacion-nagios?utm_source=api",
+    "enlace": "https://himalayas.app/companies/abast/jobs/cybersecurity-engineer?utm_source=api",
     "fuente": "Himalayas",
-    "fecha": "2026-12-12T16:40:46.000Z",
+    "fecha": "2026-12-13T14:18:30.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Cloud Network Engineer (Teletrabajo)",
+    "empresa": "Grupo NS",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/cloud-network-engineer-teletrabajo?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-13T12:55:32.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
     ]
   },
   {
-    "titulo": "Senior Network & Cloud Engineer",
-    "empresa": "Exclusive Networks USA",
+    "titulo": "Técnico de Monitorización (Nagios)",
+    "empresa": "TECDATA ENGINEERING",
     "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/exclusive-networks-usa/jobs/senior-network-cloud-engineer?utm_source=api",
+    "enlace": "https://himalayas.app/companies/tecdata-engineering/jobs/tecnico-de-monitorizacion-nagios?utm_source=api",
     "fuente": "Himalayas",
-    "fecha": "2026-12-12T12:39:48.000Z",
+    "fecha": "2026-12-12T16:40:46.000Z",
     "esEspana": true,
     "categorias": [
       "sistemas"
@@ -584,6 +644,18 @@
     "fuente": "getonbrd.com",
     "fecha": "2026-12-12T04:11:17.000Z",
     "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Infrastructure & Automation Engineer",
+    "empresa": "Excelia, SL",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/excelia-sl/jobs/infrastructure-automation-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-12T03:58:56.000Z",
+    "esEspana": true,
     "categorias": [
       "sistemas"
     ]
@@ -781,6 +853,18 @@
     ]
   },
   {
+    "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
+    "empresa": "Mercor",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time-2348103029?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-01T01:27:28.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
     "titulo": "Analista de Seguridad de la Información",
     "empresa": "ProntoPaga",
     "ubicacion": "Santiago, Chile",
@@ -862,18 +946,6 @@
     "esEspana": true,
     "categorias": [
       "seguridad"
-    ]
-  },
-  {
-    "titulo": "AI Infrastructure & Platform Operations Engineer (remote in the EU)",
-    "empresa": "Mirantis",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/mirantis/jobs/ai-infrastructure-platform-operations-engineer-remote-in-the-eu-1076512359?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-25T19:26:51.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
     ]
   },
   {
@@ -980,6 +1052,18 @@
     "fuente": "getonbrd.com",
     "fecha": "2026-11-16T21:25:34.000Z",
     "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "IT Support Specialist",
+    "empresa": "Boundless Life",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/boundless-life/jobs/it-support-specialist?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-11-12T17:27:42.000Z",
+    "esEspana": true,
     "categorias": [
       "sistemas"
     ]
