@@ -1,5 +1,53 @@
 [
   {
+    "titulo": "Sr. Threat Emulation & Exposure Consultant (Remote, GBR)",
+    "empresa": "Crowdstrike",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/crowdstrike/jobs/sr-threat-emulation-exposure-consultant-remote-gbr-9962257259?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-25T10:35:57.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Senior DevOps Engineer",
+    "empresa": "AppXite",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/appxite/jobs/senior-devops-engineer?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-25T05:05:53.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Cyber Security Engineer (SOC)",
+    "empresa": "Arsys",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/arsys/jobs/cyber-security-engineer-soc?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-24T18:22:47.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Docente en Ciberseguridad Defensiva",
+    "empresa": "Nombre",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/nombre/jobs/docente-en-ciberseguridad-defensiva?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-24T18:15:08.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
     "titulo": "Junior System Administrator",
     "empresa": "Valsoft Corporation",
     "ubicacion": "Remoto (España)",
@@ -241,30 +289,6 @@
     ]
   },
   {
-    "titulo": "AWS Cloud Platform Engineer / SRE Terraform",
-    "empresa": "Grupo NS",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/aws-cloud-platform-engineer-sre-terraform?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-20T00:53:12.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "DevOps Technician (Public Cloud AWS ). Inglés",
-    "empresa": "Grupo NS",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/devops-technician-public-cloud-aws-ingles?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-20T00:52:23.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Senior Cyber Incident Response Analyst",
     "empresa": "Integrity360",
     "ubicacion": "Remoto (España)",
@@ -363,7 +387,7 @@
   {
     "titulo": "DevOps Senior",
     "empresa": "CoyanServices",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Venezuela, Ecuador, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Ecuador, Venezuela, Suriname, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-senior-coyanservices-remote-b248",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-16T23:31:21.000Z",
@@ -447,7 +471,7 @@
   {
     "titulo": "Infrastructure Engineer Level 3 (Windows & VMWare)",
     "empresa": "Interfell",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/infrastructure-engineer-level-3-windows-vmware-interfell-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-15T21:12:57.000Z",
@@ -471,7 +495,7 @@
   {
     "titulo": "Network Engineer (Level 2)",
     "empresa": "Interfell",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/network-engineer-level-2-interfell-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-15T20:51:24.000Z",
@@ -531,7 +555,7 @@
   {
     "titulo": "Lead AWS Infrastructure Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Suriname, Venezuela, Uruguay, Honduras, Costa Rica, Mexico , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Venezuela, Suriname, Uruguay, Honduras, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/lead-aws-infrastructure-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T21:50:21.000Z",
@@ -555,7 +579,7 @@
   {
     "titulo": "DevOps Engineer",
     "empresa": "Improving",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Venezuela, Ecuador, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Ecuador, Venezuela, Suriname, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-engineer-improving-remote-95dc",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T20:37:14.000Z",
@@ -757,18 +781,6 @@
     ]
   },
   {
-    "titulo": "Technical Support Specialist (all genders)",
-    "empresa": "Contabo",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/contabo/jobs/technical-support-specialist-all-genders?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-07T18:47:06.000Z",
-    "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Ingeniero DevOps GCP & AWS",
     "empresa": "BC Tecnología",
     "ubicacion": "Santiago, Chile",
@@ -853,18 +865,6 @@
     ]
   },
   {
-    "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
-    "empresa": "Mercor",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time-2348103029?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-01T01:27:28.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
     "titulo": "Analista de Seguridad de la Información",
     "empresa": "ProntoPaga",
     "ubicacion": "Santiago, Chile",
@@ -919,18 +919,6 @@
     "enlace": "https://himalayas.app/companies/sporty-group/jobs/blue-team-security-specialist?utm_source=api",
     "fuente": "Himalayas",
     "fecha": "2026-11-29T22:47:16.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "Security Analyst (compliance and controls)",
-    "empresa": "Nebius",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/nebius/jobs/security-analyst-compliance-and-controls?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-11-29T21:35:15.000Z",
     "esEspana": true,
     "categorias": [
       "seguridad"
