@@ -1,14 +1,26 @@
 [
   {
-    "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
-    "empresa": "Mercor",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-27T11:22:43.000Z",
-    "esEspana": true,
+    "titulo": "Especialista de Infraestructura (DevOps)",
+    "empresa": "ITSMART",
+    "ubicacion": "Santiago, Chile",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/especialista-de-infraestructura-devops-itsmart-santiago",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-28T17:34:44.000Z",
+    "esEspana": false,
     "categorias": [
-      "seguridad"
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Security & Infrastructure Engineer",
+    "empresa": "Improving",
+    "ubicacion": "Peru, Colombia, Chile , Argentina",
+    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/security-infrastructure-engineer-improving-remote",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-28T16:51:30.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
     ]
   },
   {
@@ -31,30 +43,6 @@
     "fuente": "Himalayas",
     "fecha": "2026-12-26T23:08:15.000Z",
     "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Security Analyst 2nd Lvl (m/w/d)",
-    "empresa": "water IT Security GmbH",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-26T20:47:08.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
-    ]
-  },
-  {
-    "titulo": "DevOps Engineer",
-    "empresa": "Everything",
-    "ubicacion": "Remoto (mundial)",
-    "enlace": "https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-26T20:40:43.000Z",
-    "esEspana": false,
     "categorias": [
       "sistemas"
     ]
@@ -447,7 +435,7 @@
   {
     "titulo": "DevOps Senior",
     "empresa": "CoyanServices",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Venezuela, Ecuador, French Guiana, Bolivia, Uruguay, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Venezuela, Ecuador, Suriname, French Guiana, Bolivia, Uruguay, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-senior-coyanservices-remote-b248",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-16T23:31:21.000Z",
@@ -531,7 +519,7 @@
   {
     "titulo": "Infrastructure Engineer Level 3 (Windows & VMWare)",
     "empresa": "Interfell",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/infrastructure-engineer-level-3-windows-vmware-interfell-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-15T21:12:57.000Z",
@@ -555,7 +543,7 @@
   {
     "titulo": "Network Engineer (Level 2)",
     "empresa": "Interfell",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/network-engineer-level-2-interfell-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-15T20:51:24.000Z",
@@ -615,7 +603,7 @@
   {
     "titulo": "Lead AWS Infrastructure Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica, Mexico , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Uruguay, Honduras, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/lead-aws-infrastructure-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T21:50:21.000Z",
@@ -639,7 +627,7 @@
   {
     "titulo": "DevOps Engineer",
     "empresa": "Improving",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Venezuela, Ecuador, French Guiana, Bolivia, Uruguay, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Venezuela, Ecuador, Suriname, French Guiana, Bolivia, Uruguay, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-engineer-improving-remote-95dc",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-14T20:37:14.000Z",
@@ -697,6 +685,18 @@
     ]
   },
   {
+    "titulo": "Cloud Network Engineer (Teletrabajo)",
+    "empresa": "Grupo NS",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/grupo-ns/jobs/cloud-network-engineer-teletrabajo?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-13T12:55:32.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
     "titulo": "Técnico de Monitorización (Nagios)",
     "empresa": "TECDATA ENGINEERING",
     "ubicacion": "Remoto (España)",
@@ -728,18 +728,6 @@
     "fuente": "Himalayas",
     "fecha": "2026-12-12T03:58:56.000Z",
     "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "IT Support Engineer",
-    "empresa": "Mediastream",
-    "ubicacion": "Bogotá, Colombia",
-    "enlace": "https://www.getonbrd.com/jobs/technical-support/it-support-engineer-mediastream-bogota-915a",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-12-11T21:56:41.000Z",
-    "esEspana": false,
     "categorias": [
       "sistemas"
     ]
@@ -829,6 +817,18 @@
     ]
   },
   {
+    "titulo": "Technical Support Specialist (all genders)",
+    "empresa": "Contabo",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/contabo/jobs/technical-support-specialist-all-genders?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-07T18:47:06.000Z",
+    "esEspana": true,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
     "titulo": "Ingeniero DevOps GCP & AWS",
     "empresa": "BC Tecnología",
     "ubicacion": "Santiago, Chile",
@@ -836,18 +836,6 @@
     "fuente": "getonbrd.com",
     "fecha": "2026-12-07T16:37:12.000Z",
     "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "System Administrator / Helpdesk Engineer",
-    "empresa": "FP Markets",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/fp-markets/jobs/system-administrator-helpdesk-engineer-1474921135?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-06T22:15:38.000Z",
-    "esEspana": true,
     "categorias": [
       "sistemas"
     ]
@@ -949,6 +937,30 @@
     ]
   },
   {
+    "titulo": "Security Analyst (compliance and controls)",
+    "empresa": "Nebius",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/nebius/jobs/security-analyst-compliance-and-controls?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-11-29T21:35:15.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
+    "titulo": "Staff Security Engineer, Incident Response",
+    "empresa": "Databricks",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/databricks/jobs/staff-security-engineer-incident-response?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-11-27T16:57:48.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
     "titulo": "Ingeniero DevOps Cl",
     "empresa": "Imagemaker",
     "ubicacion": "Santiago, Chile",
@@ -958,18 +970,6 @@
     "esEspana": false,
     "categorias": [
       "sistemas"
-    ]
-  },
-  {
-    "titulo": "Ingeniero/a de Ciberseguridad AWS Security Hub – Fortinet Zt",
-    "empresa": "BC Tecnología",
-    "ubicacion": "Chile",
-    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/ingeniero-a-de-ciberseguridad-aws-security-hub-fortinet-zt-bc-tecnologia-remote",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-11-24T21:43:52.000Z",
-    "esEspana": false,
-    "categorias": [
-      "seguridad"
     ]
   },
   {
@@ -1040,18 +1040,6 @@
     "fuente": "Himalayas",
     "fecha": "2026-11-19T16:42:08.000Z",
     "esEspana": true,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "DevOps Senior – AWS (LATAM)",
-    "empresa": "BC Tecnología",
-    "ubicacion": "Chile",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-senior-aws-latam-bc-tecnologia-remote",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-11-16T21:25:34.000Z",
-    "esEspana": false,
     "categorias": [
       "sistemas"
     ]
@@ -1190,30 +1178,6 @@
     ]
   },
   {
-    "titulo": "Administrador/a de Infraestructura Linux",
-    "empresa": "BC Tecnología",
-    "ubicacion": "Santiago, Chile",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/administrador-a-de-infraestructura-linux-bc-tecnologia-santiago",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-10-06T21:54:29.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Ingeniero DevOps Semi Senior",
-    "empresa": "BC Tecnología",
-    "ubicacion": "Santiago, Chile",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ingeniero-devops-semi-senior-bc-tecnologia-santiago-36a8",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-10-06T19:10:53.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Arquitecto de Ciberseguridad",
     "empresa": "BICE VIDA",
     "ubicacion": "Santiago, Chile",
@@ -1226,60 +1190,12 @@
     ]
   },
   {
-    "titulo": "DevOps Azure",
-    "empresa": "BC Tecnología",
-    "ubicacion": "Santiago, Chile",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ingeniero-de-infraestructura-cloud-azure-bc-tecnologia-santiago",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-08-05T14:38:44.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Líder Técnico DevOps (WebLogic)",
-    "empresa": "BC Tecnología",
-    "ubicacion": "Remote",
-    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/lider-tecnico-devops-weblogic-bc-tecnologia-remote",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-05-29T18:29:33.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Soporte Técnico Terreno",
-    "empresa": "BC Tecnología",
-    "ubicacion": "Santiago, Chile",
-    "enlace": "https://www.getonbrd.com/jobs/technical-support/soporte-tecnico-terreno-bc-tecnologia-santiago-a3d6",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-04-07T13:59:41.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
     "titulo": "Cloud Engineer",
     "empresa": "Guinea Mobile SAC (Cuy Móvil)",
     "ubicacion": "Remote",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/cloud-engineer-guinea-mobile-sac-cuy-movil-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-02-10T20:07:57.000Z",
-    "esEspana": false,
-    "categorias": [
-      "sistemas"
-    ]
-  },
-  {
-    "titulo": "Soporte Técnico Nivel 2 – E-commerce/Marketplace",
-    "empresa": "BC Tecnología",
-    "ubicacion": "Santiago, Chile",
-    "enlace": "https://www.getonbrd.com/jobs/technical-support/soporte-tecnico-nivel-2-ecommerce-marketplace-bc-tecnologia-santiago",
-    "fuente": "getonbrd.com",
-    "fecha": "2025-12-11T21:11:52.000Z",
     "esEspana": false,
     "categorias": [
       "sistemas"
