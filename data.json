@@ -1,5 +1,41 @@
 [
   {
+    "titulo": "Infrastructure Team Lead (AWS)",
+    "empresa": "Niuro",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/infrastructure-team-lead-aws-niuro-remote",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-31T15:59:24.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "AI Infrastructure Engineer",
+    "empresa": "Modern Operators",
+    "ubicacion": "Remote",
+    "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/ai-infrastructure-engineer-modern-operators-remote",
+    "fuente": "getonbrd.com",
+    "fecha": "2026-12-30T22:09:49.000Z",
+    "esEspana": false,
+    "categorias": [
+      "sistemas"
+    ]
+  },
+  {
+    "titulo": "Security Analyst 2nd Lvl (m/w/d)",
+    "empresa": "water IT Security GmbH",
+    "ubicacion": "Remoto (España)",
+    "enlace": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api",
+    "fuente": "Himalayas",
+    "fecha": "2026-12-30T17:27:26.000Z",
+    "esEspana": true,
+    "categorias": [
+      "seguridad"
+    ]
+  },
+  {
     "titulo": "Pentester / Ethical Hacker (Web & API)",
     "empresa": "THE CLEARPOINT AI",
     "ubicacion": "Remote",
@@ -62,7 +98,7 @@
   {
     "titulo": "DevOps Engineer (AWS · Kubernetes · Terraform)",
     "empresa": "WiTi",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-engineer-aws-kubernetes-terraform-witi-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-29T13:20:32.000Z",
@@ -98,7 +134,7 @@
   {
     "titulo": "Lead AWS Infrastructure Engineer",
     "empresa": "Niuro",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Peru, Belize, Paraguay, El Salvador, Suriname, Venezuela, Uruguay, Honduras, Costa Rica, Chile , Mexico",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica, Chile , Mexico",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/lead-aws-infrastructure-engineer-niuro-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-28T19:10:31.000Z",
@@ -189,18 +225,6 @@
     "esEspana": true,
     "categorias": [
       "sistemas"
-    ]
-  },
-  {
-    "titulo": "AI and Cloud Security Analyst",
-    "empresa": "TD SYNNEX",
-    "ubicacion": "Remoto (España)",
-    "enlace": "https://himalayas.app/companies/td-synnex/jobs/ai-and-cloud-security-analyst?utm_source=api",
-    "fuente": "Himalayas",
-    "fecha": "2026-12-24T19:31:27.000Z",
-    "esEspana": true,
-    "categorias": [
-      "seguridad"
     ]
   },
   {
@@ -298,18 +322,6 @@
     "esEspana": true,
     "categorias": [
       "sistemas"
-    ]
-  },
-  {
-    "titulo": "Analista de Tecnología y Ciberseguridad",
-    "empresa": "HF Solutions",
-    "ubicacion": "Santiago, Chile",
-    "enlace": "https://www.getonbrd.com/jobs/cybersecurity/analista-de-tecnologia-y-ciberseguridad-hf-solutions-santiago",
-    "fuente": "getonbrd.com",
-    "fecha": "2026-12-22T17:51:26.000Z",
-    "esEspana": false,
-    "categorias": [
-      "seguridad"
     ]
   },
   {
@@ -495,7 +507,7 @@
   {
     "titulo": "DevOps Senior",
     "empresa": "CoyanServices",
-    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Suriname, Venezuela, Ecuador, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
+    "ubicacion": "Peru, Paraguay, Colombia, Argentina, Ecuador, Venezuela, Suriname, French Guiana, Uruguay, Bolivia, Guyana, Brazil, Falkland Islands (Malvinas) , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/devops-senior-coyanservices-remote-b248",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-16T23:31:21.000Z",
@@ -579,7 +591,7 @@
   {
     "titulo": "Infrastructure Engineer Level 3 (Windows & VMWare)",
     "empresa": "Interfell",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/infrastructure-engineer-level-3-windows-vmware-interfell-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-15T21:12:57.000Z",
@@ -603,7 +615,7 @@
   {
     "titulo": "Network Engineer (Level 2)",
     "empresa": "Interfell",
-    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Suriname, Venezuela, Honduras, Uruguay, Costa Rica , Chile",
+    "ubicacion": "Colombia, Argentina, Nicaragua, Ecuador, French Guiana, Bolivia, Guatemala, Guyana, Brazil, Falkland Islands (Malvinas), Panama, Belize, Peru, Paraguay, El Salvador, Venezuela, Suriname, Honduras, Uruguay, Costa Rica , Chile",
     "enlace": "https://www.getonbrd.com/jobs/sysadmin-devops-qa/network-engineer-level-2-interfell-remote",
     "fuente": "getonbrd.com",
     "fecha": "2026-12-15T20:51:24.000Z",
